@@ -1,3 +1,8 @@
+# For the next release
+  * **Markus Schade**
+    * meta: add Ubuntu noble to the platforms
+    * ci: run the molecule tests with molecule 26 and on Ubuntu noble
+
 # Patch Release v1.0.2 (2023-02-13)
   * **Tom Siewert**
     * tasks: Set timer state to started or stopped
