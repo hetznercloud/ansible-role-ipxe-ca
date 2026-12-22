@@ -11,6 +11,9 @@ platforms:
   - name: ipxe-ca-jammy-1
     image: ubuntu-22.04
     location: fsn1
+  - name: ipxe-ca-noble-1
+    image: ubuntu-24.04
+    location: fsn1
 
 provisioner:
   name: ansible
